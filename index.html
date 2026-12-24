@@ -23,7 +23,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{out
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
 .chips button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card)}
 .chips button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
-.star{flex:none;width:44px;height:44px;border:0;background:none;padding:10px;border-radius:50%}.star svg{display:block;width:24px;height:24px;fill:none;stroke:var(--mute);stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--hot);stroke:var(--hot)}
+.go{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600}.star{flex:none;width:44px;height:44px;border:0;background:none;padding:10px;border-radius:50%}.star svg{display:block;width:24px;height:24px;fill:none;stroke:var(--mute);stroke-width:1.7;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:var(--hot);stroke:var(--hot)}
 .tag{display:inline-block;font-size:13px;line-height:1.5;padding:1px 9px;border-radius:10px;background:var(--soft);color:var(--ink);margin:4px 6px 0 0}.tag.hot{background:var(--hot);color:var(--ld11)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -138,7 +138,7 @@ nav a{flex:none;color:#fff;text-decoration:none;padding:13px 12px;font-size:15.5
 
 <style>#sdl{margin-top:16px}</style>
 <section class="band" id="side"><div class="in"><h2>周边活动</h2><p class="mute">多为第三方主办，很多要审核，地址通过后才发，请现在就报名。本指南未与主办方逐一确认。</p><h3 style="font-size:24px;margin-top:24px">华人与中文友好活动精选</h3><div id="sdl"></div>
-<h3 style="font-size:24px;margin-top:44px">全部周边活动，<span id="pan"></span> 场</h3><p class="mute">合并自 Luma、CES Party List、CES.LIVE 等公开清单并去重，未收录成人场所活动。报名请到页尾列出的来源里找同名活动。</p>
+<h3 style="font-size:24px;margin-top:44px">全部周边活动，<span id="pan"></span> 场</h3><p class="mute">合并自 Luma、CES Party List、CES.LIVE 等公开清单并去重，未收录成人场所活动。点“报名 / 主办方页面”可直接打开对应网页；没有这个按钮的，是没找到能核对的网页。时间和名额以主办方页面为准。</p>
 <label for="paq" class="mute">搜索活动、主办方或地点</label><input id="paq" class="fl" type="search" placeholder="例如：投资人、ARIA、早餐" autocomplete="off">
 <div class="chips" id="pad" role="group" aria-label="按日期"></div><div class="chips" id="pak" role="group" aria-label="按类型"></div><div class="chips" id="paa" role="group" aria-label="按入场方式"></div><p id="pac" class="mute" aria-live="polite"></p><div id="pal"></div><button class="btn o" id="pam" hidden>显示更多</button><p style="margin-top:18px">报名入口：<a href="https://ces.live/events">CES.LIVE（中文，约 229 场）</a>、<a href="https://lbb.clandestine-events.com/ces/events/">Clandestine 活动日历（约 156 场）</a>。</p></div></section>
 
@@ -494,7 +494,7 @@ const draw=()=>{const q=el('q').value.trim().toLowerCase();const l=data.filter(e
 el('c').textContent=`${q?'找到':'显示'} ${l.length} ${o.u}`;el('l').innerHTML=l.slice(0,max).map(o.row).join('')||'<p>没有符合条件的结果，换个条件试试。</p>';el('m').hidden=l.length<=max;el('m').textContent=`再显示 ${Math.min(o.page,l.length-max)} ${o.u}（还有 ${l.length-max}）`};
 for(const [id,arr,,init] of o.f){f[id]=init||'*';chips(p+id,arr,()=>f[id],v=>{f[id]=v;max=o.page;draw()})}
 el('q').oninput=()=>{max=o.page;draw()};el('m').onclick=()=>{max+=o.page;draw()};el('n').textContent=data.length.toLocaleString();draw();return draw};
-const row2=(e,k,g,en)=>`<article class="ev"><time>${esc(DN[e.d]||e.d)}<br>${esc(e.t)}</time><div><h3>${esc(e.n)}</h3>${en?`<p class="en" lang="en">${esc(e.s)}</p>`:''}<p>${esc(e.v)}</p>${g.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div>${star(k,e.n)}</article>`;
+const row2=(e,k,g,en)=>`<article class="ev"><time>${esc(DN[e.d]||e.d)}<br>${esc(e.t)}</time><div><h3>${esc(e.n)}</h3>${en?`<p class="en" lang="en">${esc(e.s)}</p>`:''}<p>${esc(e.v)}</p>${g.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}${/^https?:/.test(e.u||'')?`<br><a class="go" href="${esc(e.u)}" target="_blank" rel="noopener" aria-label="${esc(e.n)}：报名或主办方页面">报名 / 主办方页面 ↗</a>`:''}</div>${star(k,e.n)}</article>`;
 const uniq=(a,k,all)=>[['*',all],...[...new Set(a.map(e=>e[k]))].map(x=>[x,DN[x]||x])];
 const get=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});const re=[];
 const fail=(id,u)=>()=>{$(id).innerHTML=`<p>列表没有加载出来，请刷新页面，或直接看<a href="${u}">来源</a>。</p>`};
