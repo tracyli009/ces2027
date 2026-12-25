@@ -80,6 +80,7 @@
 {"d":"6","t":"11:10","n":"物理 AI：从概念到量产（NVIDIA）","s":"Physical AI From Concept to Production, presented by NVIDIA","v":"Fontainebleau 四层 Discovery Stage","k":"机器人"},
 {"d":"6","t":"11:30","n":"CTA 基金会 Open Path 奖","s":"CES Open Path Awards presented by CTA Foundation","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
 {"d":"6","t":"11:45","n":"重新思考癌症筛查","s":"Beyond the Screen: Rethinking How We Find Cancer, presented by Abbott","v":"Venetian Expo 一层 Health Stage","k":"健康"},
+{"d":"6","t":"11:45","n":"智能产品生命周期","s":"The Rise of the Intelligent Product Lifecycle, presented by PTC","v":"LVCC West Hall 一层 Mobility Stage","k":"制造与能源"},
 {"d":"6","t":"12:00","n":"2027 哪些媒体促成购买","s":"Which Media Get Consumers to Buy in 2027? New Research from Syracuse","v":"LVCC Central Hall Creator Stage","k":"营销"},
 {"d":"6","t":"12:00","n":"比利时大使谈 CES","s":"Belgium's Ambassador on the Historic Impact at CES","v":"Venetian 三层 Lido 3105","k":"政策"},
 {"d":"6","t":"12:00","n":"对话美国能源部长 Chris Wright","s":"Powering the SI Era: A Conversation with Energy Secretary Chris Wright","v":"LVCC West Hall W232","k":"政策"},
@@ -283,7 +284,6 @@
 {"d":"7","t":"14:10","n":"残障人士教会我们什么（微软）","s":"First to Adopt, First to Know: What People with Disabilities Teach Us, presented by Microsoft","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
 {"d":"7","t":"14:15","n":"挖掘粉丝经济","s":"Eureka! The Future of Mining Fandom","v":"ARIA 一层 Joshua 9","k":"娱乐内容"},
 {"d":"7","t":"14:20","n":"数据中心与社区支持","s":"Data Centers: Building Community Support for the AI Economy","v":"LVCC North Hall N258","k":"政策"},
-{"d":"7","t":"14:25","n":"智能产品生命周期","s":"The Rise of the Intelligent Product Lifecycle, presented by PTC","v":"LVCC West Hall 一层 Mobility Stage","k":"制造与能源"},
 {"d":"7","t":"14:25","n":"从试点到路演","s":"Pilot to Pitch: Building an Investor-Ready Strategy for Today's Market","v":"Venetian Expo 一层 Health Stage","k":"创业投资"},
 {"d":"7","t":"14:30","n":"AI 创新、安全与信任","s":"AI Innovation, Security & Trust","v":"Fontainebleau 四层 Breakthrough Stage","k":"AI 与企业"},
 {"d":"7","t":"14:45","n":"创作者一代改写媒体规则","s":"The Creator Generation Is Rewriting the Rules of Media, presented by The Lighthouse","v":"LVCC Central Hall Creator Stage","k":"娱乐内容"},
@@ -330,7 +330,6 @@
 {"d":"8","t":"9:20–10:00","n":"投资包容性创新","s":"Investing in Inclusive Innovation","v":"Venetian Expo Hall G Startup Stage","k":"创业投资"},
 {"d":"8","t":"9:40–10:10","n":"赶在 Q-Day 之前","s":"Encrypted Today, Exposed Tomorrow: Beat the Q-Day Clock, presented by Deloitte","v":"Fontainebleau 四层 Discovery Stage","k":"量子与太空"},
 {"d":"8","t":"9:45–10:15","n":"见见路演冠军","s":"Meet the Winner of the 2027 CTA Foundation's Pitch Competition","v":"Venetian Expo 二层 Accessibility Stage","k":"创业投资"},
-{"d":"8","t":"10:00–10:20","n":"媒体圆桌：出行创新前路","s":"Media Panel: The Road Ahead for Mobility Innovation","v":"LVCC Grand Lobby CTA Stage","k":"汽车出行"},
 {"d":"8","t":"10:00–10:30","n":"多智能体普及平台","s":"Multi-Agent Democratization Platform, presented by Deloitte","v":"Fontainebleau 四层 Capri 4","k":"AI 与企业"},
 {"d":"8","t":"10:00–10:40","n":"NASA 的下一个前沿","s":"NASA's Next Frontier: A Vision for 2027 and Beyond","v":"LVCC West Hall W232","k":"量子与太空"},
 {"d":"8","t":"10:00–10:40","n":"睡眠是新的健康指标","s":"Sleep Is the New Health Metric. Tech Is Taking Notes.","v":"Venetian 四层 Marcello 4404","k":"健康"},
@@ -339,6 +338,7 @@
 {"d":"8","t":"10:00–10:40","n":"弥补关键矿产缺口","s":"Closing the Critical Minerals Gap","v":"LVCC North Hall N257","k":"制造与能源"},
 {"d":"8","t":"10:00–10:40","n":"为孩子打造可信 AI","s":"Generation AI: Building Safe and Trustworthy Technology for Kids, presented by IEEE","v":"LVCC West Hall W218","k":"AI 与企业"},
 {"d":"8","t":"10:00–17:00","n":"重塑运营（第 3 天）","s":"Operations Rewired: Power Up What's Possible with AI - Day 3","v":"Fontainebleau 四层 Capri 2","k":"AI 与企业"},
+{"d":"8","t":"10:00–10:20","n":"媒体圆桌：能源技术","s":"Media Panel: Powering Innovation with Energy Technology","v":"LVCC Grand Lobby CTA Stage","k":"制造与能源"},
 {"d":"8","t":"10:20–10:50","n":"智能体重新定义一线工作","s":"The Autonomous Frontline: How Agentic AI Will Redefine Work, presented by Zebra Technologies","v":"Fontainebleau 四层 Breakthrough Stage","k":"AI 与企业"},
 {"d":"8","t":"10:20–11:20","n":"连接：创新的支柱","s":"Connectivity: The Backbone of Innovation","v":"LVCC North Hall N258","k":"政策"},
 {"d":"8","t":"10:30–11:00","n":"CES 2027：塑造未来的趋势","s":"CES 2027: Tech Trends Shaping the Future","v":"LVCC Grand Lobby CTA Stage","k":"AI 与企业"},
@@ -360,7 +360,7 @@
 {"d":"8","t":"12:10–12:40","n":"CTA 基金会受助者圆桌","s":"CTA Foundation Grantee Panel","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
 {"d":"8","t":"12:30–13:00","n":"智能体商务经济","s":"The Agentic Commerce Economy: How AI Is Reshaping the Path to Purchase, presented by NielsenIQ","v":"Fontainebleau 四层 Discovery Stage","k":"零售食品美妆"},
 {"d":"8","t":"12:30–13:00","n":"走进 Anduril 的 AI 无人机大奖赛","s":"Same Drone. Code Is the Edge. Inside Anduril's AI Grand Prix, presented by JobsOhio","v":"LVCC West Hall 一层 Mobility Stage","k":"机器人"},
-{"d":"8","t":"13:00–13:20","n":"媒体圆桌：能源技术","s":"Media Panel: Powering Innovation with Energy Technology","v":"LVCC Grand Lobby CTA Stage","k":"制造与能源"},
+{"d":"8","t":"13:00–13:20","n":"媒体圆桌：出行创新前路","s":"Media Panel: The Road Ahead for Mobility Innovation","v":"LVCC Grand Lobby CTA Stage","k":"汽车出行"},
 {"d":"8","t":"13:00–13:40","n":"合理使用与 AI 创新","s":"Fair Use and the Future of AI Innovation","v":"LVCC North Hall N258","k":"政策"},
 {"d":"8","t":"13:00–13:40","n":"无障碍走向主流","s":"Accessibility Goes Mainstream: Trends Making Inclusion Consumer-Ready","v":"LVCC West Hall W218","k":"无障碍与人才"},
 {"d":"8","t":"13:00–13:40","n":"平衡网络安全与隐私","s":"Balancing Cybersecurity and Privacy Governance","v":"LVCC North Hall N261","k":"AI 与企业"},
@@ -404,5 +404,6 @@
 {"d":"8","t":"16:10–16:50","n":"自动化之外：AI 生产力","s":"Beyond Automation: The Next Generation of AI Productivity","v":"Venetian Expo Hall G Startup Stage","k":"AI 与企业"},
 {"d":"8","t":"16:10–17:00","n":"超级智能的全球竞赛","s":"The Global Race to Lead in Super Intelligence","v":"LVCC North Hall N258","k":"政策"},
 {"d":"8","t":"16:20–16:40","n":"AI 语音与口述影像","s":"The Voice Question: AI Voices, Trust, and Audio Description","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
-{"d":"8","t":"16:30–17:00","n":"全能智能体走进实体设备（Napster）","s":"AI, IRL: Omniagents Meet the World through Physical Devices, presented by Napster","v":"Fontainebleau 四层 Discovery Stage","k":"AI 与企业"}
+{"d":"8","t":"16:30–17:00","n":"全能智能体走进实体设备（Napster）","s":"AI, IRL: Omniagents Meet the World through Physical Devices, presented by Napster","v":"Fontainebleau 四层 Discovery Stage","k":"AI 与企业"},
+{"d":"8","t":"16:40","n":"无障碍舞台闭幕致辞（Verizon）","s":"What We Build Next: Closing Remarks by Verizon on the Accessibility Stage","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"}
 ]
