@@ -58,6 +58,7 @@
 {"d":"6","t":"10:00","n":"属于你的 AI 优势","s":"The AI Advantage You Own: From Ambition to Application","v":"ARIA 二层 Mariposa 5","k":"营销"},
 {"d":"6","t":"10:00","n":"重塑运营：AI 的可能（第 1 天）","s":"Operations Rewired: Power Up What's Possible with AI - Day 1","v":"Fontainebleau 四层 Capri 2","k":"AI 与企业"},
 {"d":"6","t":"10:05","n":"消费者想要混动，我们造对了吗","s":"Consumers Are Asking for Hybrids – Are We Building the Right Ones?, presented by Bosch","v":"LVCC West Hall 一层 Mobility Stage","k":"汽车出行"},
+{"d":"6","t":"10:05","n":"可穿戴能否改变疾病预防（瑞思迈）","s":"Beyond Detection: Can Wearables Change the Future of Prevention?, presented by Resmed","v":"Venetian Expo 一层 Health Stage","k":"健康"},
 {"d":"6","t":"10:20","n":"小企业，大机会","s":"Small Businesses, Big Opportunity","v":"LVCC North Hall N258","k":"政策"},
 {"d":"6","t":"10:30","n":"创作者占领电视","s":"Creators Took Over the TV","v":"LVCC Central Hall Creator Stage","k":"娱乐内容"},
 {"d":"6","t":"10:40","n":"高通 CEO 对谈：当万物皆智能","s":"CES Foundry Keynote: What Happens When Everything Becomes Intelligent?","v":"Fontainebleau 四层 Breakthrough Stage","k":"AI 与企业"},
@@ -405,5 +406,7 @@
 {"d":"8","t":"16:10–17:00","n":"超级智能的全球竞赛","s":"The Global Race to Lead in Super Intelligence","v":"LVCC North Hall N258","k":"政策"},
 {"d":"8","t":"16:20–16:40","n":"AI 语音与口述影像","s":"The Voice Question: AI Voices, Trust, and Audio Description","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
 {"d":"8","t":"16:30–17:00","n":"全能智能体走进实体设备（Napster）","s":"AI, IRL: Omniagents Meet the World through Physical Devices, presented by Napster","v":"Fontainebleau 四层 Discovery Stage","k":"AI 与企业"},
-{"d":"8","t":"16:40","n":"无障碍舞台闭幕致辞（Verizon）","s":"What We Build Next: Closing Remarks by Verizon on the Accessibility Stage","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"}
+{"d":"8","t":"16:40","n":"无障碍舞台闭幕致辞（Verizon）","s":"What We Build Next: Closing Remarks by Verizon on the Accessibility Stage","v":"Venetian Expo 二层 Accessibility Stage","k":"无障碍与人才"},
+{"d":"9","t":"9:00","n":"动手课：为自己的工作搭建 AI 流程","s":"AI at Work: Build an AI Workflow for Your Own Job","v":"LVCC North Hall N261","k":"AI 与企业"},
+{"d":"9","t":"9:00","n":"AI 方案设计：从想法到落地","s":"AI Solutions Design: From Idea to Implementation","v":"LVCC North Hall N257","k":"AI 与企业"}
 ]
